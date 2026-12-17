@@ -1,7 +1,7 @@
-# The Metal Clinic — website
+# GymDemo — website
 
-Static site for **The Metal Clinic**, an assessment-led coaching gym in Rabieh,
-Mount Lebanon (Alain Eid — ACSM-CPT, Pn1, ACE-FTS).
+Static demo site for **GymDemo**, an assessment-led coaching gym in Beirut,
+Lebanon (Alain Eid — ACSM-CPT, Pn1, ACE-FTS). A Demo by WebJuicers.
 
 No build step, no framework, no backend, no database. Plain HTML, CSS and about
 120 lines of JavaScript. Every enquiry is a `tel:` or `mailto:` link.
@@ -31,7 +31,7 @@ directory, no environment variables. Point the domain at it and it's live.
 |---|---|
 | **Phone number** | `index.html` — search `03 402 413` and `tel:+9613402413`. Note `03 402 413` and `+961 3 402 413` are the **same number**: `03` is the local form, `+961 3` the international one. |
 | **WhatsApp** | `index.html` — search `wa.me/9613402413` |
-| **Instagram** | `index.html` — search `instagram.com/themetalclinic` |
+| **Instagram** | `index.html` — search `instagram.com/gymdemo` |
 | **Opening hours** | `index.html`, the `.hours` block **and** the `openingHoursSpecification` in the JSON-LD at the top |
 | **Street address** | `index.html` — search `Starbucks building` |
 | **All page text** | `index.html` — it reads top to bottom in the order it appears on screen |
@@ -45,9 +45,8 @@ Every "WhatsApp" button opens `wa.me/9613402413` with a prefilled message.
 link opens a dead chat. If it turns out not to be, delete the WhatsApp buttons
 and the `Call` links beside them already cover it.
 
-There is **no email address on the site** — none was confirmed. To add one
-later, put it in the contact rows and the footer, and add `"email"` back to the
-JSON-LD block in `index.html`.
+The email address is `info@gymdemo.com` — search for it in `index.html`
+(contact rows, footer and the JSON-LD block).
 
 ---
 
@@ -70,6 +69,11 @@ change it, edit the `data-ig` attribute and the `href` on `.hcard` in
 Instagram's player does not autoplay; for an autoplaying loop, add the `.mp4`
 to `assets/` and replace the embed with a `<video autoplay muted loop playsinline>`.
 
+### Logo
+The logo is drawn in code, not an image: a gold hexagon with a barbell (the
+`#gd-mark` symbol in the icon sprite at the top of `index.html`) next to the
+GYM**DEMO** wordmark. The favicon is the same hexagon (`favicon.svg`).
+
 ### Brand colour
 Black and gold: `--brand` (#D4AF37) for text and lines on black, `--brand-fill`
 (#C9A227) behind dark text on buttons and labels.
@@ -78,7 +82,6 @@ Both are in `assets/css/main.css`, section 2.
 ### Still to do
 - Photos: optional — for the hero, Transformation and Small Group
 - Confirm or soften the unverified copy (fact-check items 1–8)
-- Email address — none on the site until the clinic chooses one
 - No Terms of Service or Privacy page, by decision: the site collects no data
   and has no forms
 

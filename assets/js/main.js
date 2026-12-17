@@ -1,4 +1,4 @@
-/* The Metal Clinic — site behaviour.
+/* GymDemo — site behaviour.
    Everything here is progressive: with JavaScript off, the page still reads,
    every link still works, and the first programme is still open. */
 (function () {
@@ -115,7 +115,7 @@
   function openVideo(id, opener) {
     vOpener = opener;
     vf.innerHTML = '<iframe src="https://www.instagram.com/p/' + encodeURIComponent(id) +
-      '/embed/" title="The Metal Clinic on Instagram" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
+      '/embed/" title="GymDemo on Instagram" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
     vm.hidden = false;
     document.body.classList.add('is-locked');
     vclose.focus();
