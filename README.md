@@ -1,7 +1,8 @@
 # GymDemo — website
 
 Static demo site for **GymDemo**, an assessment-led coaching gym in Beirut,
-Lebanon (Alain Eid — ACSM-CPT, Pn1, ACE-FTS). A Demo by WebJuicers.
+Lebanon (coach Karim Nader — ACSM-CPT, Pn1, ACE-FTS). A Demo by WebJuicers.
+The coach's name and the phone number `+961 12 345 678` are placeholders.
 
 No build step, no framework, no backend, no database. Plain HTML, CSS and about
 120 lines of JavaScript. Every enquiry is a `tel:` or `mailto:` link.
@@ -29,8 +30,9 @@ directory, no environment variables. Point the domain at it and it's live.
 
 | What | Where |
 |---|---|
-| **Phone number** | `index.html` — search `03 402 413` and `tel:+9613402413`. Note `03 402 413` and `+961 3 402 413` are the **same number**: `03` is the local form, `+961 3` the international one. |
-| **WhatsApp** | `index.html` — search `wa.me/9613402413` |
+| **Phone number** | `index.html` — search `+961 12 345 678` (shown on the page and in the JSON-LD) and `tel:+96112345678`. Also on the share image `assets/img/og.jpg`. |
+| **WhatsApp** | `index.html` — search `wa.me/96112345678` (each link also prefills "Hi Karim") |
+| **Coach's name** | `index.html` — search `Karim` |
 | **Instagram** | `index.html` — search `instagram.com/gymdemo` |
 | **Opening hours** | `index.html`, the `.hours` block **and** the `openingHoursSpecification` in the JSON-LD at the top |
 | **Street address** | `index.html` — search `Starbucks building` |
@@ -40,10 +42,11 @@ directory, no environment variables. Point the domain at it and it's live.
 
 ### A note on WhatsApp
 
-Every "WhatsApp" button opens `wa.me/9613402413` with a prefilled message.
-**Test one on a real phone** — if that number isn't registered on WhatsApp the
-link opens a dead chat. If it turns out not to be, delete the WhatsApp buttons
-and the `Call` links beside them already cover it.
+Every "WhatsApp" button opens `wa.me/96112345678` with a prefilled message.
+`+961 12 345 678` is a placeholder, so those links open a dead chat until a real
+number is put in. When it is, **test one on a real phone** — if the number isn't
+registered on WhatsApp, delete the WhatsApp buttons; the `Call` links beside them
+already cover it.
 
 The email address is `info@gymdemo.com` — search for it in `index.html`
 (contact rows, footer and the JSON-LD block).
@@ -52,7 +55,7 @@ The email address is `info@gymdemo.com` — search for it in `index.html`
 
 ## What's on the page
 
-Hero · About Alain (the 100 lb story) · How it works (assess → prescribe → execute → review) ·
+Hero · About Karim (the 100 lb story) · How it works (assess → prescribe → execute → review) ·
 Programs accordion (Transformation, One-to-one, Small group, Nutrition, Online) ·
 Why people stay with the gym-tour video · Pricing (no figures — each card opens WhatsApp with a
 question about that package) · Contact with map and live open/closed status ·

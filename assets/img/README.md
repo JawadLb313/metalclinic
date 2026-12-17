@@ -18,12 +18,12 @@
 
 ## Removed on purpose
 
-The old logo, Alain's photo, the client side-profile photo and the dumbbell
+The old logo, the real coach's photo, the client side-profile photo and the dumbbell
 banner (it showed the old gym's lit sign) were replaced with the stock photos
 above when the gym was renamed GymDemo. The logo is now drawn in code (see the
 main README).
 
-All before/after photos (Alain's and the clients'), the client results section,
+All before/after photos (the coach's and the clients'), the client results section,
 and the hip-thrust photo were taken off the site at the client's request. The
 "100 lb" story is now told in type in the About section instead.
 
